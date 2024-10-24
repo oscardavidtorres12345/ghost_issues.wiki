@@ -1,1 +1,1 @@
-![diagrama11](https://github.com/user-attachments/assets/7ea7691b-2837-4c07-854f-93eabe648ee0)
+![DiagramaGUI](https://github.com/user-attachments/assets/3ca0ee6b-22bd-46fd-b211-5b0c1a8fe2d1)
